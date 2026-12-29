@@ -74,6 +74,4 @@ python3 -I doglink/smoke-test.py /path/to/DoglinkOS-2nd.img build/doglink/payloa
 
 ## 上游与许可证
 
-基于 [shenwenAI/swllm.cpp](https://github.com/shenwenAI/swllm.cpp/tree/e23369afee4ca7ce42f957017b72f1d7a030c861) 的 Apache-2.0 源码。本目录的移植改动包括 DoglinkOS 文件读取和无异常解析、独立用户态启动/运行时、确定性采样与构建和测试脚本；Linux CPU 版本保留作对照。
-
 本程序按 [Apache License, Version 2.0](LICENSE) 分发。模型权重、DoglinkOS 启动镜像和 QEMU 不随本目录分发，分别适用各自的许可证。
